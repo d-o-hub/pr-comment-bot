@@ -1,0 +1,54 @@
+#!/usr/bin/env bash
+# ============================================================
+# config.sh.example - Example configuration file
+# Copy this to config.sh and uncomment values you want to set
+# ============================================================
+
+# ── Jules Configuration ──────────────────────────────────────
+# The Jules handle to mention in comments
+# export JULES_HANDLE="@jules"
+
+# The comment body posted to unresolved threads
+# export COMMENT_BODY="${JULES_HANDLE} address feedback, git commit, git push, verify with gh cli the changes in the pr"
+
+# Jules' GitHub username (for checking if already replied)
+# export JULES_GITHUB_USER="google-labs-jules"
+
+# ── GraphQL Pagination ───────────────────────────────────────
+# Max review threads to fetch per page
+# export GRAPHQL_THREADS_FIRST=50
+
+# Max comments to fetch per thread
+# export GRAPHQL_COMMENTS_FIRST=20
+
+# ── Watch/Polling Configuration ─────────────────────────────
+# Interval in seconds between polling for new commits (0 to disable)
+# export WATCH_INTERVAL=0
+
+# Maximum time in seconds to wait for new commits (600 = 10 minutes)
+# export MAX_WAIT=0
+
+# Skip watch loop entirely (true/false)
+# export SKIP_WATCH=true
+
+# ── Display Configuration ────────────────────────────────────
+# Max characters to display from comment body preview
+# export COMMENT_PREVIEW_LENGTH=80
+
+# Number of recent commits to display in verification
+# export RECENT_COMMITS_COUNT=5
+
+# ── GitHub Account ─────────────────────────────────────────
+# Auto-switch to repo owner account (true/false)
+# When true, script will switch to the account matching the repo owner
+
+# ── Output Configuration ─────────────────────────────────────
+# Enable colored output (true/false)
+# export COLOR_OUTPUT=true
+
+# Log level: ERROR, WARN, INFO, DEBUG
+# export LOG_LEVEL=INFO
+
+# ── Paths ────────────────────────────────────────────────────
+# Log directory for test scripts
+# export LOG_DIR="./logs"
